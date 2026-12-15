@@ -1,0 +1,5 @@
+domain_sector,post_segment,post_count,total_views,avg_views,mean_engagement_rate_pct
+Entertainment,Baseline Post,1651,133861642,81079.13,6.7942
+Entertainment,Viral Outlier,18,21963332,1220185.11,7.5701
+Sports,Baseline Post,1823,162086866,88912.16,6.4894
+Sports,Viral Outlier,18,40343543,2241307.94,7.4008

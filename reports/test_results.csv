@@ -1,0 +1,8 @@
+test_id,test_name,status,details
+T1,No duplicate primary keys,PASS,"duplicate counts={'dim_creator.creator_id': 0, 'dim_content_type.content_type_id': 0, 'dim_date.date_id': 0, 'dim_time.hour_id': 0, 'fact_post_engagement.post_id': 0}"
+T2,No missing required fields,PASS,"dim_nulls=0, fact_req_nulls=0, unexpected_er_nulls=0"
+T3,Valid value ranges and edge-case rules,PASS,"neg=0, bad_hours=0, likes>views=0, bad_er_nulls=0"
+T4,Python totals match SQLite totals,PASS,views: py=358255383 vs sql=358255383; mean_er: py=6.643 vs sql=6.643
+T5,Every fact row has matching dimension rows,PASS,"orphans(creator=0, ctype=0, date=0, hour=0)"
+T6,"10-post engagement rate verified across formula, Python, and SQL",PASS,"rows=10, max_sql_diff=0.000000"
+T7,Data quality audit log complete,PASS,"rules_logged=19, total_rows_touched=398"

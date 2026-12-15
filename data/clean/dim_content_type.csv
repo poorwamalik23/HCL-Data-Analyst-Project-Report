@@ -1,0 +1,7 @@
+content_type_id,content_type,format_category,target_duration_bucket
+1,Short Video,Short-Form,15-60s
+2,Highlight Reel,Short-Form,60-240s
+3,Live Stream,Long-Form,20-90m
+4,Carousel Post,Visual/Static,0s (Static)
+5,Podcast Clip,Short-Form,45-180s
+6,Long-Form Video,Long-Form,7-30m

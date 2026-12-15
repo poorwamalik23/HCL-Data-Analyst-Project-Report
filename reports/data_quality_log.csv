@@ -1,0 +1,20 @@
+issue,rule_applied,rows_affected
+Duplicate creator records,Keep first row per trimmed creator_id in raw_creators.csv,4
+Inconsistent creator platform text,Trim whitespace and map lowercase platform aliases to canonical names,3
+Missing creator region,Fill missing creator region values with 'Unknown' for auditability,4
+Inconsistent creator region text,Trim whitespace and map region abbreviations/casing to canonical labels,4
+Exact duplicate post rows,Drop identical duplicate rows while keeping one canonical record,35
+Conflict duplicate post_id rows,Keep the latest/highest-counter record per duplicate post_id,15
+Inconsistent post platform text,Trim whitespace and map platform casing/aliases to YouTube/Instagram/X/TikTok,35
+Negative post duration_sec,Convert negative duration_sec sign errors to non-negative absolute values,16
+Missing post content_type,Infer missing content_type deterministically from post duration_sec bucket,28
+Inconsistent post content_type text,Trim whitespace and map lowercase/hyphenated content_type variants to 6 standard names,38
+Deleted or removed posts,Retain rows with is_deleted=1 and exclude from active engagement KPIs,65
+Invalid or out-of-range published_at timestamps,Impute unparseable or non-2025 timestamps using creator median valid timestamp,12
+Out-of-range posted_hour values,Replace hour values outside 0-23 with the hour extracted from published_at,10
+Negative post view counts,Convert negative views sign errors to non-negative absolute values,14
+Missing post view counts,Impute missing views with content_type median non-zero views,18
+Missing likes or comments counters,Fill missing likes/comments with 0 so total interaction sums remain defined,24
+Zero-view posts (including stray sync-lag counters),Zero out stray interactions on views=0 posts and leave engagement_rate NULL,25
+Impossible likes exceeding views,Cap likes at 95% of views when raw likes > views due to counter sync lag,12
+Extreme viral outlier posts,"Flag active posts with views >= P99 (640,643) as is_viral_outlier=1",36

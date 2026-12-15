@@ -1,0 +1,11 @@
+post_id,platform,content_type,is_viral_outlier,views,likes,comments,shares,saves,total_interactions,engagement_rate,manual_formula_er_pct,abs_diff,verified_match
+POST00001,X,Long-Form Video,0,34652,821,128,159,121,1229,3.5467,3.5467,0.0,True
+POST00003,X,Live Stream,0,22114,893,346,127,77,1443,6.5253,6.5253,0.0,True
+POST00005,X,Podcast Clip,0,40560,1492,238,246,204,2180,5.3748,5.3748,0.0,True
+POST00006,TikTok,Highlight Reel,0,159741,15622,2469,2772,2014,22877,14.3213,14.3213,0.0,True
+POST00008,Instagram,Carousel Post,0,11415,462,66,62,124,714,6.2549,6.2549,0.0,True
+POST00009,TikTok,Short Video,0,27234,2369,235,418,297,3319,12.187,12.187,0.0,True
+POST00037,TikTok,Long-Form Video,1,797996,23916,3890,4245,3190,35241,4.4162,4.4162,0.0,True
+POST00002,Instagram,Long-Form Video,0,35007,607,103,123,84,917,2.6195,2.6195,0.0,True
+POST00004,X,Long-Form Video,0,60933,1304,223,229,212,1968,3.2298,3.2298,0.0,True
+POST00007,Instagram,Podcast Clip,0,41678,1745,292,314,232,2583,6.1975,6.1975,0.0,True

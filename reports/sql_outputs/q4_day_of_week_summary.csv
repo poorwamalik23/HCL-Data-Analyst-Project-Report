@@ -1,0 +1,8 @@
+day_of_week,day_num_of_week,day_type,active_posts,total_views,mean_engagement_rate_pct
+Saturday,6,Weekend,499,45859591,7.4554
+Friday,5,Weekday,509,56418803,7.411
+Sunday,7,Weekend,515,59373806,7.0077
+Thursday,4,Weekday,476,44536268,6.7515
+Tuesday,2,Weekday,515,56830051,6.1675
+Monday,1,Weekday,513,51603150,5.9325
+Wednesday,3,Weekday,483,43633714,5.7599

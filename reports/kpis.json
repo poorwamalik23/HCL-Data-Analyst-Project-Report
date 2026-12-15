@@ -1,0 +1,150 @@
+{
+  "warehouse_counts": {
+    "total_posts_in_warehouse": 3600,
+    "active_posts": 3535,
+    "deleted_posts": 65,
+    "zero_view_active_posts": 25,
+    "valid_er_posts": 3510,
+    "viral_outlier_posts": 36
+  },
+  "headline_metrics": {
+    "total_active_views": 358255383,
+    "total_active_interactions": 25770192,
+    "mean_engagement_rate_pct": 6.643,
+    "median_engagement_rate_pct": 6.0842,
+    "baseline_non_outlier_mean_er_pct": 6.6342,
+    "viral_outlier_mean_er_pct": 7.4855,
+    "viral_share_of_total_views_pct": 17.39,
+    "avg_views_baseline": 85189.55,
+    "avg_views_viral_outlier": 1730746.53
+  },
+  "interaction_mix_pct": {
+    "likes_pct": 69.95,
+    "comments_pct": 10.63,
+    "shares_pct": 12.17,
+    "saves_pct": 7.25
+  },
+  "best_posting_schedule": {
+    "best_day": "Saturday",
+    "best_day_mean_er_pct": 7.4554,
+    "best_hour": "20:00",
+    "best_hour_time_slot": "Evening Prime (18-23)",
+    "best_hour_mean_er_pct": 8.2314,
+    "best_day_hour_combo": "Saturday 14:00",
+    "best_day_hour_combo_er_pct": 10.6509
+  },
+  "content_type_highlights": {
+    "top_content_type": "Short Video",
+    "top_content_type_mean_er_pct": 8.3774,
+    "lowest_content_type": "Long-Form Video",
+    "lowest_content_type_mean_er_pct": 4.5939,
+    "ranking": [
+      {
+        "content_type": "Short Video",
+        "active_posts": 903,
+        "total_views": 92560415,
+        "mean_er_pct": 8.3774,
+        "median_er_pct": 7.9205
+      },
+      {
+        "content_type": "Highlight Reel",
+        "active_posts": 722,
+        "total_views": 94468986,
+        "mean_er_pct": 7.6795,
+        "median_er_pct": 6.8721
+      },
+      {
+        "content_type": "Live Stream",
+        "active_posts": 387,
+        "total_views": 37188131,
+        "mean_er_pct": 6.3656,
+        "median_er_pct": 6.1846
+      },
+      {
+        "content_type": "Carousel Post",
+        "active_posts": 553,
+        "total_views": 29215222,
+        "mean_er_pct": 5.5116,
+        "median_er_pct": 5.407
+      },
+      {
+        "content_type": "Podcast Clip",
+        "active_posts": 435,
+        "total_views": 26588060,
+        "mean_er_pct": 5.4094,
+        "median_er_pct": 4.8743
+      },
+      {
+        "content_type": "Long-Form Video",
+        "active_posts": 510,
+        "total_views": 78234569,
+        "mean_er_pct": 4.5939,
+        "median_er_pct": 3.9072
+      }
+    ]
+  },
+  "platform_summary": [
+    {
+      "platform": "TikTok",
+      "active_posts": 874,
+      "total_views": 104159543,
+      "mean_er_pct": 8.0007
+    },
+    {
+      "platform": "Instagram",
+      "active_posts": 782,
+      "total_views": 89555573,
+      "mean_er_pct": 6.9436
+    },
+    {
+      "platform": "YouTube",
+      "active_posts": 1040,
+      "total_views": 95860134,
+      "mean_er_pct": 6.2286
+    },
+    {
+      "platform": "X",
+      "active_posts": 814,
+      "total_views": 68680133,
+      "mean_er_pct": 5.4257
+    }
+  ],
+  "region_summary": [
+    {
+      "region": "North America",
+      "active_posts": 994,
+      "total_views": 104428929,
+      "mean_er_pct": 7.198
+    },
+    {
+      "region": "Europe",
+      "active_posts": 905,
+      "total_views": 82304707,
+      "mean_er_pct": 6.599
+    },
+    {
+      "region": "LATAM",
+      "active_posts": 651,
+      "total_views": 55241457,
+      "mean_er_pct": 6.122
+    },
+    {
+      "region": "India",
+      "active_posts": 630,
+      "total_views": 53538401,
+      "mean_er_pct": 6.0102
+    },
+    {
+      "region": "Unknown",
+      "active_posts": 218,
+      "total_views": 46401833,
+      "mean_er_pct": 7.3366
+    },
+    {
+      "region": "APAC",
+      "active_posts": 112,
+      "total_views": 16340056,
+      "mean_er_pct": 7.3097
+    }
+  ]
+}

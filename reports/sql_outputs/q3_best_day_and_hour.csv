@@ -1,0 +1,16 @@
+day_of_week,day_num_of_week,time_slot,hour_label,active_posts,avg_views,mean_engagement_rate_pct
+Saturday,6,Afternoon (12-17),14:00,26,80350.19,10.6509
+Friday,5,Afternoon (12-17),13:00,23,56064.91,10.6219
+Friday,5,Evening Prime (18-23),18:00,44,100501.66,10.5893
+Thursday,4,Afternoon (12-17),13:00,24,105246.58,9.9169
+Thursday,4,Evening Prime (18-23),20:00,46,110703.7,9.8137
+Monday,1,Afternoon (12-17),14:00,21,125211.33,9.7235
+Saturday,6,Afternoon (12-17),15:00,30,144895.0,9.7141
+Wednesday,3,Evening Prime (18-23),22:00,20,66615.55,9.7081
+Sunday,7,Evening Prime (18-23),19:00,52,130643.19,9.5664
+Tuesday,2,Evening Prime (18-23),20:00,39,74808.28,9.2016
+Saturday,6,Evening Prime (18-23),20:00,34,99161.82,8.9091
+Friday,5,Evening Prime (18-23),21:00,34,87061.26,8.5099
+Tuesday,2,Afternoon (12-17),17:00,33,106257.61,8.4394
+Sunday,7,Evening Prime (18-23),21:00,46,81825.83,8.3187
+Saturday,6,Evening Prime (18-23),18:00,54,90623.26,8.3186

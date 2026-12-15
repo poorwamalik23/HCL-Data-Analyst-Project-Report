@@ -1,0 +1,65 @@
+creator_id,creator_handle,creator_name,platform,region,niche,follower_tier,subscriber_count
+CR001,@cric_central_01,Cric Central,YouTube,LATAM,Music & Concerts,Macro (1M-5M),2695794
+CR002,@pitch_live_02,Pitch Live,youtube ,Europe,Football,Mega (5M+),6452558
+CR003,@arena_digest_03,Arena Digest,X,LATAM,Movies & Trailers,Micro (<100K),80025
+CR004,@goal_network_04,Goal Network,TikTok,,Music & Concerts,Mega (5M+),10131614
+CR005,@clutch_media_05,Clutch Media,YouTube,Europe,Esports,Mid (100K-1M),802892
+CR006,@beat_express_06,Beat Express,Instagram,india,Cricket,Micro (<100K),63821
+CR007,@cine_hub_07,Cine Hub,X,LATAM,Football,Macro (1M-5M),3418742
+CR008,@stage_nation_08,Stage Nation,TikTok,North America,Cricket,Mega (5M+),18110284
+CR009,@boundary_chronicles_09,Boundary Chronicles,YouTube,LATAM,Movies & Trailers,Mid (100K-1M),281550
+CR010,@pixel_spotlight_10,Pixel Spotlight,YOUTUBE,India,Music & Concerts,Macro (1M-5M),1628585
+CR011,@rhythm_cast_11,Rhythm Cast,X,LATAM,Esports,Mid (100K-1M),923034
+CR012,@trailer_crew_12,Trailer Crew,TikTok,North America,Cricket,Micro (<100K),57869
+CR013,@wicket_beats_13,Wicket Beats,YouTube,India,Movies & Trailers,Micro (<100K),58299
+CR014,@turbo_daily_14,Turbo Daily,Instagram,Europe,Comedy & Pop Culture,Macro (1M-5M),2689320
+CR015,@vibe_insider_15,Vibe Insider,X,IN,Cricket,Macro (1M-5M),2221375
+CR016,@matchday_lab_16,Matchday Lab,TikTok,LATAM,Comedy & Pop Culture,Mid (100K-1M),441607
+CR017,@encore_zone_17,Encore Zone,YouTube,Europe,Music & Concerts,Micro (<100K),34782
+CR018,@showtime_tv_18,Showtime TV,Instagram,,Movies & Trailers,Macro (1M-5M),4000967
+CR019,@striker_replay_19,Striker Replay,X,Europe,Football,Mid (100K-1M),768005
+CR020,@fanzone_pulse_20,FanZone Pulse,TikTok,Europe,Cricket,Micro (<100K),34785
+CR021,@cric_central_21,Cric Central,YouTube,Europe,Music & Concerts,Mid (100K-1M),511010
+CR022,@pitch_live_22,Pitch Live,Instagram,LATAM,Music & Concerts,Mid (100K-1M),646816
+CR023,@arena_digest_23,Arena Digest,ig,Europe,Movies & Trailers,Micro (<100K),46276
+CR024,@goal_network_24,Goal Network,TikTok,North America,Comedy & Pop Culture,Mid (100K-1M),298105
+CR025,@clutch_media_25,Clutch Media,YouTube,LATAM,Cricket,Micro (<100K),41375
+CR026,@beat_express_26,Beat Express,Instagram,North America,Comedy & Pop Culture,Macro (1M-5M),2150976
+CR027,@cine_hub_27,Cine Hub,X,Europe,Music & Concerts,Macro (1M-5M),3989619
+CR028,@stage_nation_28,Stage Nation,TikTok,North America,Esports,Micro (<100K),81982
+CR029,@boundary_chronicles_29,Boundary Chronicles,YouTube, North America,Cricket,Macro (1M-5M),1387679
+CR030,@pixel_spotlight_30,Pixel Spotlight,Instagram,North America,Movies & Trailers,Mid (100K-1M),253855
+CR031,@rhythm_cast_31,Rhythm Cast,X,India,Esports,Mid (100K-1M),697946
+CR032,@trailer_crew_32,Trailer Crew,TikTok,North America,Football,Macro (1M-5M),2180670
+CR033,@wicket_beats_33,Wicket Beats,YouTube,North America,Comedy & Pop Culture,Micro (<100K),31135
+CR034,@turbo_daily_34,Turbo Daily,Instagram,APAC,Esports,Macro (1M-5M),4457178
+CR035,@vibe_insider_35,Vibe Insider,X,,Movies & Trailers,Macro (1M-5M),4684412
+CR036,@matchday_lab_36,Matchday Lab,TikTok,Europe,Movies & Trailers,Mid (100K-1M),492970
+CR037,@encore_zone_37,Encore Zone,YouTube,India,Esports,Mid (100K-1M),869160
+CR038,@showtime_tv_38,Showtime TV,Instagram,India,Movies & Trailers,Mid (100K-1M),373944
+CR039,@striker_replay_39,Striker Replay,X,India,Esports,Macro (1M-5M),4262304
+CR040,@fanzone_pulse_40,FanZone Pulse,TikTok,Europe,Music & Concerts,Mid (100K-1M),478637
+CR041,@cric_central_41,Cric Central,YouTube,Europe,Cricket,Micro (<100K),70489
+CR042,@pitch_live_42,Pitch Live,Instagram,europe ,Movies & Trailers,Mid (100K-1M),154539
+CR043,@arena_digest_43,Arena Digest,X,North America,Music & Concerts,Micro (<100K),35116
+CR044,@goal_network_44,Goal Network,TikTok,Europe,Movies & Trailers,Mega (5M+),7468886
+CR045,@clutch_media_45,Clutch Media,YouTube,Europe,Esports,Mid (100K-1M),407902
+CR046,@beat_express_46,Beat Express,Instagram,India,Cricket,Mid (100K-1M),915605
+CR047,@cine_hub_47,Cine Hub,X,LATAM,Cricket,Mid (100K-1M),188665
+CR048,@stage_nation_48,Stage Nation,TikTok,North America,Esports,Mid (100K-1M),898396
+CR049,@boundary_chronicles_49,Boundary Chronicles,YouTube,North America,Movies & Trailers,Mid (100K-1M),341590
+CR050,@pixel_spotlight_50,Pixel Spotlight,Instagram,North America,Comedy & Pop Culture,Micro (<100K),55724
+CR051,@rhythm_cast_51,Rhythm Cast,X,LATAM,Cricket,Micro (<100K),87732
+CR052,@trailer_crew_52,Trailer Crew,TikTok,,Football,Macro (1M-5M),1457159
+CR053,@wicket_beats_53,Wicket Beats,YouTube,North America,Football,Macro (1M-5M),3522835
+CR054,@turbo_daily_54,Turbo Daily,Instagram,LATAM,Football,Mega (5M+),6632954
+CR055,@vibe_insider_55,Vibe Insider,X,India,Football,Mid (100K-1M),151052
+CR056,@matchday_lab_56,Matchday Lab,TikTok,North America,Football,Macro (1M-5M),4161712
+CR057,@encore_zone_57,Encore Zone,YouTube,North America,Football,Mid (100K-1M),910907
+CR058,@showtime_tv_58,Showtime TV,Instagram,North America,Comedy & Pop Culture,Mega (5M+),8604335
+CR059,@striker_replay_59,Striker Replay,X,India,Music & Concerts,Mid (100K-1M),157275
+CR060,@fanzone_pulse_60,FanZone Pulse,TikTok,APAC,Cricket,Macro (1M-5M),4393790
+CR003,@arena_digest_03,Arena Digest,X,LATAM,Movies & Trailers,Micro (<100K),80025
+CR012,@trailer_crew_12,Trailer Crew,TikTok,North America,Cricket,Micro (<100K),57869
+CR026,@beat_express_26,Beat Express,Instagram,North America,Comedy & Pop Culture,Macro (1M-5M),2150976
+CR045,@clutch_media_45,Clutch Media,YouTube,Europe,Esports,Mid (100K-1M),407902

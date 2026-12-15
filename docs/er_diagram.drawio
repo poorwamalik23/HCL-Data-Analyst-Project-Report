@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" modified="2026-12-15T08:30:00.000Z" agent="Antigravity" version="24.7.17">
+  <diagram id="star-schema-er" name="Social Media Star Schema">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="fact" value="fact_post_engagement&#xa;--------------------&#xa;PK post_id (VARCHAR)&#xa;FK creator_id&#xa;FK content_type_id&#xa;FK date_id&#xa;FK hour_id&#xa;--------------------&#xa;post_title&#xa;published_at&#xa;duration_sec&#xa;views&#xa;likes&#xa;comments&#xa;shares&#xa;saves&#xa;is_deleted&#xa;is_viral_outlier&#xa;engagement_rate" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="430" y="180" width="240" height="330" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_creator" value="dim_creator&#xa;--------------------&#xa;PK creator_id (VARCHAR)&#xa;creator_handle&#xa;creator_name&#xa;platform&#xa;region&#xa;niche&#xa;follower_tier&#xa;subscriber_count" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="70" y="120" width="220" height="190" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_ctype" value="dim_content_type&#xa;--------------------&#xa;PK content_type_id (INT)&#xa;content_type&#xa;format_category&#xa;target_duration_bucket" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="70" y="380" width="220" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_date" value="dim_date&#xa;--------------------&#xa;PK date_id (INT)&#xa;full_date&#xa;year&#xa;quarter&#xa;month_num&#xa;month_name&#xa;year_month&#xa;day_of_week&#xa;day_num_of_week&#xa;is_weekend" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="810" y="100" width="220" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_time" value="dim_time&#xa;--------------------&#xa;PK hour_id (INT)&#xa;hour_24&#xa;hour_label&#xa;time_slot" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="810" y="390" width="220" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="1 : N" style="endArrow=ERmany;startArrow=ERone;html=1;rounded=0;exitX=1;exitY=0.3;entryX=0;entryY=0.15;" edge="1" parent="1" source="dim_creator" target="fact">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="1 : N" style="endArrow=ERmany;startArrow=ERone;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.25;" edge="1" parent="1" source="dim_ctype" target="fact">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="1 : N" style="endArrow=ERmany;startArrow=ERone;html=1;rounded=0;exitX=0;exitY=0.4;entryX=1;entryY=0.2;" edge="1" parent="1" source="dim_date" target="fact">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="1 : N" style="endArrow=ERmany;startArrow=ERone;html=1;rounded=0;exitX=0;exitY=0.5;entryX=1;entryY=0.3;" edge="1" parent="1" source="dim_time" target="fact">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
